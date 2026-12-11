@@ -1,0 +1,514 @@
+{
+  "$schema": "./index.schema.json",
+  "version": 1,
+  "about": "Links-only index of open-source agent skills for research. Each entry points at its original repository; nothing is copied here. README.md's index section is generated from this file by scripts/build_readme.py.",
+  "tasks": {
+    "assistant": "Several tasks, or the whole research process",
+    "search": "Literature search, review and reference management",
+    "writing": "Drafting and revising a manuscript",
+    "figures": "Research figures",
+    "analysis": "Data analysis and experiments",
+    "peer-review": "Reviewing a manuscript",
+    "slides": "Presentations",
+    "patent": "Patent drafting"
+  },
+  "categories": [
+    {
+      "id": "general",
+      "title": "综合技能库",
+      "title_en": "General libraries",
+      "note": "覆盖科研多个环节的成套技能。"
+    },
+    {
+      "id": "search",
+      "title": "检索、综述与文献管理",
+      "title_en": "Search, reviews and references"
+    },
+    {
+      "id": "writing",
+      "title": "论文写作与修改",
+      "title_en": "Writing and revision"
+    },
+    {
+      "id": "figures",
+      "title": "图表",
+      "title_en": "Figures"
+    },
+    {
+      "id": "analysis",
+      "title": "数据分析",
+      "title_en": "Data analysis"
+    },
+    {
+      "id": "peer-review",
+      "title": "审稿与反馈",
+      "title_en": "Peer review"
+    },
+    {
+      "id": "slides",
+      "title": "幻灯片",
+      "title_en": "Slides"
+    },
+    {
+      "id": "patent",
+      "title": "专利",
+      "title_en": "Patents"
+    },
+    {
+      "id": "field",
+      "title": "学科专用",
+      "title_en": "By field",
+      "note": "面向某一学科的成套技能。"
+    },
+    {
+      "id": "index",
+      "title": "同类索引",
+      "title_en": "Other indexes",
+      "note": "别人整理的科研 skills 合集，可以互相参照。"
+    }
+  ],
+  "entries": [
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "name": "scientific-agent-skills",
+      "category": "general",
+      "tasks": [
+        "assistant",
+        "search",
+        "analysis",
+        "figures"
+      ],
+      "summary": "面向自然科学的大型技能库，一百多个经过验证的技能，覆盖数据库查询、生物信息、化学、数据分析等。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 177,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "name": "AI-Research-SKILLs",
+      "category": "general",
+      "tasks": [
+        "assistant",
+        "analysis"
+      ],
+      "summary": "面向 AI 研究与工程的技能库，从训练、评测到实验管理，可用于多种 AI 助手。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 98,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills",
+      "name": "academic-research-skills",
+      "category": "general",
+      "tasks": [
+        "assistant",
+        "search",
+        "writing",
+        "peer-review"
+      ],
+      "summary": "Claude Code 的学术研究全流程技能：调研、写作、审阅、修改、定稿。",
+      "license": "见原项目",
+      "branch": "main",
+      "skill_files": 5,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills-codex",
+      "name": "academic-research-skills-codex",
+      "category": "general",
+      "tasks": [
+        "assistant",
+        "search",
+        "writing",
+        "peer-review"
+      ],
+      "summary": "上一条的 Codex 版本，强调人在回路的研究流程。",
+      "license": "见原项目",
+      "branch": "main",
+      "skill_files": 2,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Galaxy-Dawn/claude-scholar",
+      "name": "claude-scholar",
+      "category": "general",
+      "tasks": [
+        "assistant"
+      ],
+      "summary": "半自动科研助手配置，覆盖选题、编程、实验、写作，支持 Claude Code、Codex CLI、Kimi Code CLI、OpenCode。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 46,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "zLanqing/codex-claude-academic-skills",
+      "name": "codex-claude-academic-skills",
+      "category": "general",
+      "tasks": [
+        "writing",
+        "analysis",
+        "slides"
+      ],
+      "summary": "三个中文学术技能：文献阅读报告与学术 PPT/Word、论文写作、科学计算。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 24,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "LeonChaoX/qinyan-academic-skills",
+      "name": "qinyan-academic-skills",
+      "category": "general",
+      "tasks": [
+        "assistant"
+      ],
+      "summary": "多语言学术技能库，一百八十多个技能，覆盖文献发现、科学写作、基金申请等。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 187,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "luwill/research-skills",
+      "name": "research-skills",
+      "category": "general",
+      "tasks": [
+        "search",
+        "slides"
+      ],
+      "summary": "把常用科研经验和流程封装成的一组技能。",
+      "license": "未声明",
+      "branch": "main",
+      "skill_files": 6,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "flonat/flonat-research",
+      "name": "flonat-research",
+      "category": "general",
+      "tasks": [
+        "search",
+        "writing",
+        "slides"
+      ],
+      "summary": "给博士研究者的 Claude Code + Codex 配置：技能、子代理、hooks 和规则。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 87,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "joshzyj/open-scholar-skill",
+      "name": "open-scholar-skill",
+      "category": "general",
+      "tasks": [
+        "assistant"
+      ],
+      "summary": "学术研究用的 Claude Code 插件。",
+      "license": "见原项目",
+      "branch": "main",
+      "skill_files": 36,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Weizhena/Deep-Research-skills",
+      "name": "Deep-Research-skills",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "结构化深度调研技能，关键节点由人确认，支持 Claude Code、OpenCode、Codex。",
+      "license": "MIT",
+      "branch": "master",
+      "skill_files": 20,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "stephenlzc/AI-Powered-Literature-Review-Skills",
+      "name": "AI-Powered-Literature-Review-Skills",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "八个阶段的系统性文献综述流程，多代理并行，中英双语说明。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 1,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "xingtaxueshu/literature-review-skills",
+      "name": "literature-review-skills",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "五个文献综述技能：问题提炼、综述模块、方法比较、矛盾梳理、研究空白发现。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 6,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "lingzhi227/agent-research-skills",
+      "name": "agent-research-skills",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "Claude Code 的系统性学术文献综述技能。",
+      "license": "未声明",
+      "branch": "main",
+      "skill_files": 31,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "cookjohn/gs-skills",
+      "name": "gs-skills",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "通过 Chrome DevTools MCP 使用 Google Scholar：检索、引用追踪、全文获取、导出到 Zotero。",
+      "license": "MIT",
+      "branch": "master",
+      "skill_files": 6,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "yorkeccak/scientific-skills",
+      "name": "scientific-skills",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "用自然语言检索 PubMed、arXiv、bioRxiv、ChEMBL、临床试验等科学数据库。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 13,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "congcongwang0122/zotero-skill",
+      "name": "zotero-skill",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "读取 Zotero 某个分类下的全部文献，整理总结并生成长篇综述。",
+      "license": "未声明",
+      "branch": "main",
+      "skill_files": 1,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "WenyuChiou/zotero-skills",
+      "name": "zotero-skills",
+      "category": "search",
+      "tasks": [
+        "search"
+      ],
+      "summary": "Zotero 增删改查：本地 API 读、Web API 写，支持标签、笔记、合并重复条目、PDF 附件。",
+      "license": "MIT",
+      "branch": "master",
+      "skill_files": 1,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "lishix520/academic-paper-skills",
+      "name": "academic-paper-skills",
+      "category": "writing",
+      "tasks": [
+        "writing"
+      ],
+      "summary": "论文规划与写作的两个技能（策划、撰写），带质量检查点。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 2,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Boom5426/Nature-Paper-Skills",
+      "name": "Nature-Paper-Skills",
+      "category": "writing",
+      "tasks": [
+        "writing",
+        "peer-review"
+      ],
+      "summary": "按 Nature 系期刊风格起草、修改、自查和返修稿件的技能。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 28,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "yunshenwuchuxun/latex-paper-skills",
+      "name": "latex-paper-skills",
+      "category": "writing",
+      "tasks": [
+        "writing"
+      ],
+      "summary": "模块化的 LaTeX 论文写作、修改与管理技能。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 9,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "AAASS554/codex-academic-paper-skills",
+      "name": "codex-academic-paper-skills",
+      "category": "writing",
+      "tasks": [
+        "writing"
+      ],
+      "summary": "Codex 用的学位论文规划与修改技能，面向软件工程方向。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 2,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Adkid-Zephyr/oral-paper-skill",
+      "name": "oral-paper-skill",
+      "category": "writing",
+      "tasks": [
+        "writing"
+      ],
+      "summary": "从 883 篇顶会 Oral 论文摘要中归纳共通写法，用来对照改进自己的论文。",
+      "license": "未声明",
+      "branch": "main",
+      "skill_files": 1,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "TingxiYu/academic-figure-skill",
+      "name": "academic-figure-skill",
+      "category": "figures",
+      "tasks": [
+        "figures"
+      ],
+      "summary": "学术图表生成：理解数据、推荐图表类型、按投稿格式出图。",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "skill_files": 1,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "claesbackman/AI-research-feedback",
+      "name": "AI-research-feedback",
+      "category": "peer-review",
+      "tasks": [
+        "peer-review",
+        "slides"
+      ],
+      "summary": "给学术研究做审阅和反馈的一组 Claude Code 技能。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 13,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "Spark-To-Paper-Skills/spark-to-paper-skills",
+      "name": "spark-to-paper-skills",
+      "category": "general",
+      "tasks": [
+        "assistant",
+        "analysis",
+        "writing",
+        "figures"
+      ],
+      "summary": "输入一句研究想法，自动读文献、设计并运行实验、写出论文初稿。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 14,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "aipoch/medical-research-skills",
+      "name": "medical-research-skills",
+      "category": "field",
+      "tasks": [
+        "analysis",
+        "writing"
+      ],
+      "summary": "医学研究技能：方案设计、数据分析、证据整理、学术写作。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 605,
+      "added": "2026-12-11",
+      "field": "medicine"
+    },
+    {
+      "repo": "duyunzhoudyz/dyz-med-paper-skills",
+      "name": "dyz-med-paper-skills",
+      "category": "field",
+      "tasks": [
+        "search",
+        "analysis",
+        "writing",
+        "peer-review"
+      ],
+      "summary": "面向中国医生和医学研究生的 32 个技能：PubMed 检索、统计、中英写作、选刊投稿、审稿返修。",
+      "license": "见原项目",
+      "branch": "main",
+      "skill_files": 32,
+      "added": "2026-12-11",
+      "field": "medicine"
+    },
+    {
+      "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
+      "name": "Auto-Empirical-Research-Skills",
+      "category": "field",
+      "tasks": [
+        "analysis"
+      ],
+      "summary": "社会科学实证研究技能合集，覆盖八个学科，强调可复现。",
+      "license": "见原项目",
+      "branch": "main",
+      "skill_files": 1262,
+      "added": "2026-12-11",
+      "field": "social-science"
+    },
+    {
+      "repo": "HaonanAlex/MGMT-Paper-Skills",
+      "name": "MGMT-Paper-Skills",
+      "category": "field",
+      "tasks": [
+        "analysis",
+        "writing",
+        "figures"
+      ],
+      "summary": "管理学论文写作技能和 MCP 工作流，适用于 Codex 和 Claude。",
+      "license": "见原项目",
+      "branch": "main",
+      "skill_files": 17,
+      "added": "2026-12-11",
+      "field": "management"
+    },
+    {
+      "repo": "InternScience/Awesome-Scientific-Skills",
+      "name": "Awesome-Scientific-Skills",
+      "category": "index",
+      "tasks": [],
+      "summary": "开放的科研 Agent Skills 精选合集。",
+      "license": "MIT",
+      "branch": "main",
+      "skill_files": 0,
+      "added": "2026-12-11"
+    },
+    {
+      "repo": "HughYau/AcademicForge",
+      "name": "AcademicForge",
+      "category": "index",
+      "tasks": [],
+      "summary": "学术写作与研究技能合集，按需配置。",
+      "license": "见原项目",
+      "branch": "site-first",
+      "skill_files": 33,
+      "added": "2026-12-11"
+    }
+  ]
+}

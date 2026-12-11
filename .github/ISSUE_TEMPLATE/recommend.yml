@@ -1,0 +1,45 @@
+name: 推荐 skill / Recommend a skill
+description: 推荐或自荐一个科研用的 agent skill
+title: "[推荐] "
+labels: ["recommend"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 仓库地址 / Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - 综合技能库
+        - 检索、综述与文献管理
+        - 论文写作与修改
+        - 图表
+        - 数据分析
+        - 审稿与反馈
+        - 幻灯片
+        - 专利
+        - 学科专用
+        - 同类索引
+        - 其他（请在简述里说明）
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 一句话简述 / One-line description
+      description: 它做什么、适合谁，不超过 60 字。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认 / Checks
+      options:
+        - label: 仓库公开，里面有可用的 SKILL.md 或同类 agent 指令文件
+          required: true
+        - label: 我是作者（自荐）

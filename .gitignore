@@ -12,17 +12,13 @@
 !/assets/
 !/assets/readme-hero.svg
 
-# Public skill directories
-!/corpus-building/
-!/corpus-building/**
-!/evidence-review/
-!/evidence-review/**
-!/literature-discovery/
-!/literature-discovery/**
-!/research-writing/
-!/research-writing/**
-!/source-intake/
-!/source-intake/**
+# Scholay Workbench's entry skills, synced from scholay-academic/workbench
+!/workbench/
+!/workbench/**
+
+# The earlier public skills, kept for those who use them
+!/legacy/
+!/legacy/**
 
 # Never publish local/editor files, credentials, generated output, or private
 # source drops even if they are copied here by accident.
@@ -64,3 +60,14 @@ temp/
 /data/
 /uploads/
 !.env.example
+
+# Index maintenance (listed last so they win over the ignores above)
+!CONTRIBUTING.md
+!/.github/
+!/.github/**
+!/scripts/
+!/scripts/check_links.py
+!/scripts/build_readme.py
+!/scripts/sync_workbench_skills.sh
+!index.json
+!index.schema.json

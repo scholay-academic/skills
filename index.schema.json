@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scholay Skills index",
+  "type": "object",
+  "required": ["version", "tasks", "categories", "entries"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "const": 1 },
+    "about": { "type": "string" },
+    "tasks": {
+      "description": "The Scholay Workbench assistant's tasks an entry can serve.",
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "title_en"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "title_en": { "type": "string" },
+          "note": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["repo", "name", "category", "tasks", "summary", "license", "branch", "skill_files", "added"],
+        "properties": {
+          "repo": { "type": "string", "pattern": "^[\\w.-]+/[\\w.-]+$", "description": "owner/name on GitHub" },
+          "name": { "type": "string" },
+          "category": { "type": "string", "description": "A categories[].id" },
+          "tasks": { "type": "array", "items": { "type": "string" }, "description": "Keys of tasks" },
+          "field": { "type": "string", "description": "For category field: the discipline" },
+          "summary": { "type": "string", "description": "One line in Chinese, our own words" },
+          "license": { "type": "string", "description": "SPDX id; 见原项目 when GitHub reports NOASSERTION; 未声明 when there is none" },
+          "branch": { "type": "string", "description": "Default branch when last checked" },
+          "skill_files": { "type": "integer", "minimum": 0, "description": "SKILL.md files in the repository when last checked" },
+          "added": { "type": "string", "format": "date" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
