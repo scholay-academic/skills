@@ -509,6 +509,21 @@
       "branch": "site-first",
       "skill_files": 33,
       "added": "2026-12-11"
+    },
+    {
+      "repo": "healthvietnam/healthvietnam.com",
+      "name": "healthvietnam.com",
+      "category": "field",
+      "tasks": [
+        "search",
+        "analysis"
+      ],
+      "summary": "面向医学科普检索、检验指标解读、临床公式计算与东南亚多语健康导航的 5 个技能及远程 MCP。",
+      "license": "见原项目",
+      "branch": "main",
+      "skill_files": 5,
+      "added": "2026-12-17",
+      "field": "medicine"
     }
   ]
 }

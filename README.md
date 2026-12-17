@@ -41,7 +41,7 @@
 
 <!-- index:start -->
 
-共 32 个项目。条目按收录时间排列，新的在后。数据源是 [`index.json`](index.json)。
+共 33 个项目。条目按收录时间排列，新的在后。数据源是 [`index.json`](index.json)。
 
 - [综合技能库](#综合技能库)
 - [检索、综述与文献管理](#检索综述与文献管理)
@@ -114,6 +114,7 @@
 [dyz-med-paper-skills](https://github.com/duyunzhoudyz/dyz-med-paper-skills)|面向中国医生和医学研究生的 32 个技能：PubMed 检索、统计、中英写作、选刊投稿、审稿返修。|检索、分析、写作、审稿|见原项目
 [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills)|社会科学实证研究技能合集，覆盖八个学科，强调可复现。|分析|见原项目
 [MGMT-Paper-Skills](https://github.com/HaonanAlex/MGMT-Paper-Skills)|管理学论文写作技能和 MCP 工作流，适用于 Codex 和 Claude。|分析、写作、图表|见原项目
+[healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)|面向医学科普检索、检验指标解读、临床公式计算与东南亚多语健康导航的 5 个技能及远程 MCP。|检索、分析|见原项目
 
 ### 同类索引
 
